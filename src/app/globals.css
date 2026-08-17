@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f4f7f6; /* Pale Ice Gray */
+  --foreground: #0f121a; /* Deep Midnight Blue */
+  --card: #eaeeed;       /* Cool ice gray card bg */
+  --primary: #1f4e5b;    /* Deep Ocean Teal */
+  --muted: #5c6b73;      /* Muted Blue-Gray */
+  --border: #d1dbdb;     /* Border gray */
+}
+
+.dark {
+  --background: #0a0c10; /* Midnight Obsidian */
+  --foreground: #f1f3f5; /* Cool Ice White */
+  --card: #12151f;       /* Cool dark blue-gray card bg */
+  --primary: #e9c46a;    /* Saffron Gold */
+  --muted: #8e9aa8;      /* Muted cool blue-gray */
+  --border: #212636;     /* Border cool blue */
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-primary: var(--primary);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+
+  --font-sans: var(--font-plus-jakarta-sans), sans-serif;
+  --font-display: var(--font-space-grotesk), sans-serif;
+  --font-mono: var(--font-space-mono), monospace;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+::selection {
+  background-color: var(--primary);
+  color: var(--background);
+}
