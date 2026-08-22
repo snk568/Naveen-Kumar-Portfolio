@@ -140,15 +140,19 @@ export const portfolioData: PortfolioData = {
   skills: [
     {
       category: "Languages",
-      items: ["JavaScript (ES6+)", "TypeScript", "Python", "Go"]
+      items: ["JavaScript (ES6+)", "TypeScript", "Python", "Java", "Go"]
     },
     {
       category: "Frontend Frameworks",
-      items: ["React", "Next.js", "Angular", "AngularJS", "Tailwind CSS"]
+      items: [ "HTML5", "CSS3", "React", "Next.js", "Angular", "AngularJS", "Tailwind CSS", "Bootstrap", "Material UI", "shadcn/ui"]
     },
     {
       category: "Backend Frameworks",
       items: ["Node.js", "Express.js", "NestJS", "FastAPI"]
+    },
+    {
+    category: "Caching & Message Brokers",
+    items: ["Redis", "RabbitMQ"]
     },
     {
       category: "API & Real-Time Sync",
