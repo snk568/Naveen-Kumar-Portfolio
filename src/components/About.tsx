@@ -2,20 +2,27 @@
 
 import { useTranslation } from "@/hooks/useTranslation";
 import { portfolioData } from "@/data/portfolioData";
+import { motion } from "framer-motion";
 
 export function About() {
   const { t } = useTranslation();
 
   return (
-    <section id="about" className="py-28 px-6 bg-card transition-colors duration-300 border-b border-border">
+    <section id="about" className="py-28 px-6 bg-card transition-colors duration-300 border-b border-border overflow-hidden">
       <div className="mx-auto max-w-6xl w-full space-y-20">
         
         {/* Section Header */}
-        <div className="border-b border-border/60 pb-6">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "-60px" }}
+          transition={{ duration: 0.5, ease: "easeOut" }}
+          className="border-b border-border/60 pb-6"
+        >
           <h2 className="font-display text-4xl md:text-6xl font-bold text-foreground tracking-tight select-none">
             {t.sections.about}
           </h2>
-        </div>
+        </motion.div>
 
         {/* Two-Column Details */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
@@ -65,3 +72,4 @@ export function About() {
     </section>
   );
 }
+

@@ -3,6 +3,7 @@
 import { useTranslation } from "@/hooks/useTranslation";
 import { portfolioData } from "@/data/portfolioData";
 import { ExternalLink } from "lucide-react";
+import { motion } from "framer-motion";
 
 export function Projects() {
   const { t } = useTranslation();
@@ -10,21 +11,33 @@ export function Projects() {
   const [camu, phoenix, bulletin] = portfolioData.projects;
 
   return (
-    <section id="projects" className="py-28 px-6 bg-card transition-colors duration-300 border-b border-border">
+    <section id="projects" className="py-28 px-6 bg-card transition-colors duration-300 border-b border-border overflow-hidden">
       <div className="mx-auto max-w-6xl w-full space-y-20">
         
         {/* Section Header */}
-        <div className="border-b border-border/60 pb-6">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "-60px" }}
+          transition={{ duration: 0.5, ease: "easeOut" }}
+          className="border-b border-border/60 pb-6"
+        >
           <h2 className="font-display text-4xl md:text-6xl font-bold text-foreground tracking-tight select-none">
             {t.sections.projects}
           </h2>
-        </div>
+        </motion.div>
 
         {/* Asymmetrical Project Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-x-12 gap-y-16">
           
           {/* Project 1: CAMU (Spans 7 columns on desktop) */}
-          <div className="lg:col-span-7 flex flex-col justify-between border-t border-border/60 pt-8 group">
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-60px" }}
+            transition={{ duration: 0.6, ease: "easeOut" }}
+            className="lg:col-span-7 flex flex-col justify-between border-t border-border/60 pt-8 group"
+          >
             <div className="space-y-6">
               <div className="flex items-center justify-between">
                 <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-primary font-bold">
@@ -73,10 +86,16 @@ export function Projects() {
                 ))}
               </div>
             </div>
-          </div>
+          </motion.div>
 
           {/* Project 2: Phoenix (Spans 5 columns on desktop) */}
-          <div className="lg:col-span-5 flex flex-col justify-between border-t border-border/60 pt-8 group">
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-60px" }}
+            transition={{ duration: 0.6, delay: 0.1, ease: "easeOut" }}
+            className="lg:col-span-5 flex flex-col justify-between border-t border-border/60 pt-8 group"
+          >
             <div className="space-y-6">
               <div className="flex items-center justify-between">
                 <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-primary font-bold">
@@ -125,10 +144,16 @@ export function Projects() {
                 ))}
               </div>
             </div>
-          </div>
+          </motion.div>
 
           {/* Project 3: Bulletin (Spans full width, 83% width capped, aligned right) */}
-          <div className="lg:col-span-12 flex flex-col justify-between border-t border-border/60 pt-8 lg:w-[83.33%] lg:ml-auto mt-6 group">
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-60px" }}
+            transition={{ duration: 0.6, delay: 0.15, ease: "easeOut" }}
+            className="lg:col-span-12 flex flex-col justify-between border-t border-border/60 pt-8 lg:w-[83.33%] lg:ml-auto mt-6 group"
+          >
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
               
               <div className="lg:col-span-7 space-y-6">
@@ -171,10 +196,11 @@ export function Projects() {
               </div>
 
             </div>
-          </div>
+          </motion.div>
 
         </div>
       </div>
     </section>
   );
 }
+

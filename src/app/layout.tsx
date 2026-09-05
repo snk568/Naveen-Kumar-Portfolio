@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Space_Grotesk, Plus_Jakarta_Sans, Space_Mono } from "next/font/google";
 import { ThemeProvider } from "@/components/ThemeProvider";
+import { PortfolioBuddy } from "@/components/chat/PortfolioBuddy";
 import { portfolioData } from "@/data/portfolioData";
 import "./globals.css";
 
@@ -45,6 +46,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="min-h-full flex flex-col bg-background text-foreground transition-colors duration-300">
         <ThemeProvider>
           {children}
+          <PortfolioBuddy />
         </ThemeProvider>
       </body>
     </html>

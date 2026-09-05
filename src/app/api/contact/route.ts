@@ -13,7 +13,7 @@ export async function POST(request: Request) {
     }
 
     const apiKey = process.env.RESEND_API_KEY;
-    const recipientEmail = process.env.CONTACT_EMAIL || "naveen.sivakumar@example.com";
+    const recipientEmail = process.env.CONTACT_EMAIL || "snknaveen9629@gmail.com";
     const defaultSubject = `Contact Form: Message from ${name}`;
 
     // Mocking submission if no Resend key is provided (useful for development)
@@ -49,7 +49,7 @@ export async function POST(request: Request) {
     }
 
     return NextResponse.json({ success: true });
-  } catch (error) {
+  } catch {
     return NextResponse.json(
       { error: "Internal server error" },
       { status: 500 }

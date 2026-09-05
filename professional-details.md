@@ -25,12 +25,36 @@ I have experience working across the full software development lifecycle—from 
 # Experience
 
 ## Software Engineer
+**Soft Suave Technologies**  
+**Location:** Chennai, Tamil Nadu, India  
+**Experience:** 2+ Years  
+Soft Suave Technologies is an AI-enabled product engineering and IT services company headquartered in Chennai, India. Contributed to the design, development, and maintenance of modern web applications by building scalable features, developing backend services, integrating cloud technologies (AWS S3, CloudFront, GCP), optimizing MongoDB and MySQL application performance, and collaborating with cross-functional teams to deliver reliable, production-ready enterprise software.
 
-**Soft Suave Technologies**
+## Summer Web Development Intern
+**Vyugam Solutions**  
+**Location:** Hosur, Tamil Nadu, India  
+**Experience:** Jun 2023 – Jul 2023  
+Contributed to multiple facets of web development using a skill set that includes HTML, CSS, MySQL, and CodeIgniter. Communicated with team members about project status and addressed technical issues as they arose.
 
-**Experience:** 2 Years
+---
 
-Contributed to the design, development, and maintenance of modern web applications by building scalable features, developing backend services, integrating cloud technologies, optimizing application performance, and collaborating with cross-functional teams to deliver reliable, production-ready software.
+# Education
+
+## Bachelor of Engineering (B.E.) in Computer Science and Engineering
+**Government College of Engineering Bargur**, Krishnagiri, Tamil Nadu  
+**Duration:** 2020 – 2024  
+**Score:** 87.70% (First Class with Distinction)  
+**Core Coursework:** Data Structures & Algorithms, Object-Oriented Programming, Database Management Systems, Operating Systems, Distributed Systems.
+
+## Higher Secondary Certificate (HSC)
+**Government Higher Secondary School Muthugapatti**, Namakkal, Tamil Nadu  
+**Duration:** 2019 – 2020  
+**Score:** 79.83% (Secured School First in HSC examination)
+
+## Secondary School Leaving Certificate (SSLC)
+**Government Higher Secondary School Muthugapatti**, Namakkal, Tamil Nadu  
+**Duration:** 2017 – 2018  
+**Score:** 89.80%
 
 ---
 
@@ -232,6 +256,14 @@ AngularJS • Node.js • Firebase • JavaScript
 
 ---
 
-# Contact
+# Contact & Profiles
 
-I'm always interested in collaborating on innovative projects, exploring emerging technologies, and building software that creates meaningful impact. Feel free to connect with me for opportunities, collaborations, or technical discussions.
+* **Email:** [snknaveen9629@gmail.com](mailto:snknaveen9629@gmail.com)
+* **LinkedIn:** [https://www.linkedin.com/in/naveen-kumar-s-345372270/](https://www.linkedin.com/in/naveen-kumar-s-345372270/)
+* **GitHub:** [https://github.com/snk568](https://github.com/snk568)
+* **LeetCode:** [https://leetcode.com/pattu_kuttyma/](https://leetcode.com/pattu_kuttyma/) (200+ Solved)
+* **HackerRank:** [https://www.hackerrank.com/profile/snknaveen2003](https://www.hackerrank.com/profile/snknaveen2003) (5-Star Problem Solving)
+* **Spoken Languages:** Fluent in English, Tamil, and Kannada.
+
+---
+

@@ -3,7 +3,7 @@
 import React, { useState } from "react";
 import { useTranslation } from "@/hooks/useTranslation";
 import { portfolioData } from "@/data/portfolioData";
-import { Send, CheckCircle, AlertTriangle, ArrowUpRight } from "lucide-react";
+import { Send, CheckCircle, AlertTriangle, ArrowUpRight, Code, Award } from "lucide-react";
 
 export function Contact() {
   const { t } = useTranslation();
@@ -37,7 +37,7 @@ export function Contact() {
       } else {
         setStatus("error");
       }
-    } catch (error) {
+    } catch {
       setStatus("error");
     }
   };
@@ -117,6 +117,52 @@ export function Contact() {
                 </div>
                 <ArrowUpRight className="w-3.5 h-3.5 text-muted group-hover:text-primary group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
               </a>
+
+              {/* LeetCode Link */}
+              {portfolioData.contact.leetcode && (
+                <a
+                  href={portfolioData.contact.leetcode}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center justify-between p-4 border border-border bg-background hover:border-primary/45 transition-colors group"
+                >
+                  <div className="flex items-center gap-3">
+                    <Code className="w-5 h-5 text-muted group-hover:text-primary transition-colors" />
+                    <div className="text-left">
+                      <span className="block font-sans text-sm font-medium text-foreground">
+                        LeetCode
+                      </span>
+                      <span className="block font-mono text-[9px] text-muted">
+                        200+ Solved
+                      </span>
+                    </div>
+                  </div>
+                  <ArrowUpRight className="w-3.5 h-3.5 text-muted group-hover:text-primary group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+                </a>
+              )}
+
+              {/* HackerRank Link */}
+              {portfolioData.contact.hackerrank && (
+                <a
+                  href={portfolioData.contact.hackerrank}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center justify-between p-4 border border-border bg-background hover:border-primary/45 transition-colors group"
+                >
+                  <div className="flex items-center gap-3">
+                    <Award className="w-5 h-5 text-muted group-hover:text-primary transition-colors" />
+                    <div className="text-left">
+                      <span className="block font-sans text-sm font-medium text-foreground">
+                        HackerRank
+                      </span>
+                      <span className="block font-mono text-[9px] text-muted">
+                        5-Star Problem Solving
+                      </span>
+                    </div>
+                  </div>
+                  <ArrowUpRight className="w-3.5 h-3.5 text-muted group-hover:text-primary group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+                </a>
+              )}
             </div>
           </div>
 
@@ -224,3 +270,4 @@ export function Contact() {
     </footer>
   );
 }
+

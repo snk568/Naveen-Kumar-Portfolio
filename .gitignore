@@ -1,0 +1,38 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.js
+.yarn/install-state.gz
+
+# Next.js build output
+/.next/
+/out/
+/build/
+/dist/
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Environment files
+.env
+.env*.local
+
+# Python / Virtual Environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Vector Database local storage
+chroma_db/
+
+# System / IDE
+.DS_Store
+*.pem
+.vscode/
+.idea/
+
+# Swap files
+*.swp
+.*.swp

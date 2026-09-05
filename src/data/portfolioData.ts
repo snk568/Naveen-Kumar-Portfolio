@@ -18,8 +18,20 @@ export interface SkillGroup {
 export interface Experience {
   role: string;
   company: string;
+  location?: string;
   duration: string;
+  isCurrent?: boolean;
   description: string;
+}
+
+export interface Education {
+  degree: string;
+  institution: string;
+  location: string;
+  duration: string;
+  score?: string;
+  honors?: string;
+  details?: string;
 }
 
 export interface EngineeringPrinciple {
@@ -35,6 +47,7 @@ export interface PortfolioData {
   about: string[];
   principles: EngineeringPrinciple[];
   experience: Experience[];
+  education: Education[];
   projects: Project[];
   skills: SkillGroup[];
   corePillars: string[];
@@ -44,8 +57,11 @@ export interface PortfolioData {
   contact: {
     text: string;
     email: string;
+    phone?: string;
     github: string;
     linkedin: string;
+    leetcode?: string;
+    hackerrank?: string;
   };
 }
 
@@ -76,8 +92,45 @@ export const portfolioData: PortfolioData = {
     {
       role: "Software Engineer",
       company: "Soft Suave Technologies",
+      location: "Chennai, Tamil Nadu, India",
       duration: "2+ Years",
-      description: "Contributed to the design, development, and maintenance of modern web applications by building scalable features, developing backend services, integrating cloud technologies, optimizing application performance, and collaborating with cross-functional teams to deliver reliable, production-ready software."
+      isCurrent: true,
+      description: "Soft Suave Technologies is an AI-enabled product engineering and IT services company headquartered in Chennai, India. Currently working as a Software Engineer with 2+ years of experience, contributing to designing and developing scalable enterprise web applications, resilient backend microservices, and high-performance RESTful APIs. Integrated cloud solutions with AWS (S3, CloudFront) and GCP, optimized database schemas and aggregation queries in MongoDB and MySQL, and collaborated across cross-functional Agile engineering teams delivering reliable production-ready software."
+    },
+    {
+      role: "Summer Web Development Intern",
+      company: "Vyugam Solutions",
+      location: "Hosur, Tamil Nadu, India",
+      duration: "Jun 2023 – Jul 2023",
+      description: "Contributed to full-stack web development projects utilizing HTML, CSS, MySQL, and CodeIgniter. Communicated with senior engineers regarding application features, database queries, and bug resolution."
+    }
+  ],
+  education: [
+    {
+      degree: "B.E. in Computer Science and Engineering",
+      institution: "Government College of Engineering Bargur",
+      location: "Krishnagiri, Tamil Nadu, India",
+      duration: "2020 – 2024",
+      score: "87.70%",
+      honors: "First Class with Distinction",
+      details: "Comprehensive coursework in Data Structures & Algorithms, Object-Oriented Programming, Database Management Systems, Operating Systems, and Distributed Computing."
+    },
+    {
+      degree: "Higher Secondary Certificate (HSC)",
+      institution: "Government Higher Secondary School Muthugapatti",
+      location: "Namakkal, Tamil Nadu, India",
+      duration: "2019 – 2020",
+      score: "79.83%",
+      honors: "Secured School First rank in HSC board examination",
+      details: "Specialized in Computer Science, Mathematics, Physics, and Chemistry."
+    },
+    {
+      degree: "Secondary School Leaving Certificate (SSLC)",
+      institution: "Government Higher Secondary School Muthugapatti",
+      location: "Namakkal, Tamil Nadu, India",
+      duration: "2017 – 2018",
+      score: "89.80%",
+      details: "Secured high academic distinction with strong foundations in science and mathematics."
     }
   ],
   projects: [
@@ -191,8 +244,11 @@ export const portfolioData: PortfolioData = {
   resumeUrl: "https://drive.google.com/file/d/1Q4v_9pxjwV3VYpDS34nnUZyY4TxLHl6Y/view?usp=sharing",
   contact: {
     text: "I'm always interested in collaborating on innovative projects, exploring emerging technologies, and building software that creates meaningful impact. Feel free to connect with me for opportunities, collaborations, or technical discussions.",
-    email: "naveen.sivakumar@example.com",
-    github: "https://github.com/naveenkumar-sivakumar",
-    linkedin: "https://linkedin.com/in/naveenkumar-sivakumar"
+    email: "snknaveen9629@gmail.com",
+    github: "https://github.com/snk568",
+    linkedin: "https://www.linkedin.com/in/naveen-kumar-s-345372270/",
+    leetcode: "https://leetcode.com/pattu_kuttyma/",
+    hackerrank: "https://www.hackerrank.com/profile/snknaveen2003"
   }
 };
+
