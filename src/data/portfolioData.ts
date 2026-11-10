@@ -241,7 +241,7 @@ export const portfolioData: PortfolioData = {
     "Model Context Protocol (MCP)"
   ],
   philosophy: "I believe great software is built through continuous learning, thoughtful engineering, and a commitment to solving real-world problems with scalable, reliable, and maintainable solutions.",
-  resumeUrl: "https://drive.google.com/file/d/1Q4v_9pxjwV3VYpDS34nnUZyY4TxLHl6Y/view?usp=sharing",
+  resumeUrl: "https://drive.google.com/file/d/1P2oH4IUCTCLLqL-rrHwaT_E6j7w6D-LJ/view?usp=sharing",
   contact: {
     text: "I'm always interested in collaborating on innovative projects, exploring emerging technologies, and building software that creates meaningful impact. Feel free to connect with me for opportunities, collaborations, or technical discussions.",
     email: "snknaveen9629@gmail.com",
