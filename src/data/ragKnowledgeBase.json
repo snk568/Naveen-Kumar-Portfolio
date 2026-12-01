@@ -22,7 +22,7 @@
       "location",
       "chennai"
     ],
-    "content": "Naveen Kumar Sivakumar is a full-stack Software Engineer based in Chennai, Tamil Nadu, India, with 2+ years of experience. His current organization is Soft Suave Technologies, where he has worked as a Software Engineer since September 2024, on-site with an EdTech client. He is open to SDE, backend, full-stack and AI engineering roles. His resume is available at [Resume (PDF)]({{resumeUrl}}). He can be contacted by email at {{email}}, on [LinkedIn]({{linkedin}}) and on [GitHub]({{github}}).",
+    "content": "Naveen Kumar Sivakumar is a full-stack Software Engineer based in Chennai, Tamil Nadu, India, with 2+ years of experience. His current organization is Soft Suave Technologies, where he has worked as a Software Engineer since September 2024, on-site with an EdTech client. He is open to new opportunities. His resume is available at [Resume (PDF)]({{resumeUrl}}). He can be contacted by email at {{email}}, on [LinkedIn]({{linkedin}}) and on [GitHub]({{github}}).",
     "sample_queries": [
       "What is Naveen's full name?",
       "Who is Naveen Kumar Sivakumar?",
@@ -483,7 +483,7 @@
       "reach",
       "recruiter"
     ],
-    "content": "To contact or interview Naveen Kumar Sivakumar: email [{{email}}](mailto:{{email}}), [LinkedIn]({{linkedin}}), [GitHub]({{github}}). Resume: [Resume (PDF)]({{resumeUrl}}). His phone number is private; use email or LinkedIn. He is open to SDE, backend, full-stack and AI engineering roles.",
+    "content": "To contact or interview Naveen Kumar Sivakumar: email [{{email}}](mailto:{{email}}), [LinkedIn]({{linkedin}}), [GitHub]({{github}}). Resume: [Resume (PDF)]({{resumeUrl}}). His phone number is private; use email or LinkedIn. He is open to new opportunities.",
     "sample_queries": [
       "How can I contact Naveen?",
       "Where is Naveen's resume?",

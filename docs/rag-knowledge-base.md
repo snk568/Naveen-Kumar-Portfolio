@@ -7,7 +7,7 @@
 
 `id: naveen_identity_and_status` · `category: profile`
 
-Naveen Kumar Sivakumar is a full-stack Software Engineer based in Chennai, Tamil Nadu, India, with 2+ years of experience. His current organization is Soft Suave Technologies, where he has worked as a Software Engineer since September 2024, on-site with an EdTech client. He is open to SDE, backend, full-stack and AI engineering roles. His resume is available at [Resume (PDF)](https://drive.google.com/file/d/1YP7pzdErtW1_yTR83VMd6XPH3-8hdPNU/view?usp=sharing). He can be contacted by email at snknaveen9629@gmail.com, on [LinkedIn](https://www.linkedin.com/in/naveen-kumar-s-345372270/) and on [GitHub](https://github.com/snk568).
+Naveen Kumar Sivakumar is a full-stack Software Engineer based in Chennai, Tamil Nadu, India, with 2+ years of experience. His current organization is Soft Suave Technologies, where he has worked as a Software Engineer since September 2024, on-site with an EdTech client. He is open to new opportunities. His resume is available at [Resume (PDF)](https://drive.google.com/file/d/1YP7pzdErtW1_yTR83VMd6XPH3-8hdPNU/view?usp=sharing). He can be contacted by email at snknaveen9629@gmail.com, on [LinkedIn](https://www.linkedin.com/in/naveen-kumar-s-345372270/) and on [GitHub](https://github.com/snk568).
 
 **Sample questions:** What is Naveen's full name? · Who is Naveen Kumar Sivakumar? · Where does Naveen work currently? · Is Naveen open to work? · What roles is Naveen looking for?
 
@@ -151,6 +151,6 @@ Coding profiles: [LeetCode](https://leetcode.com/pattu_kuttyma/) and [HackerRank
 
 `id: contact_and_hiring_info` · `category: contact`
 
-To contact or interview Naveen Kumar Sivakumar: email [snknaveen9629@gmail.com](mailto:snknaveen9629@gmail.com), [LinkedIn](https://www.linkedin.com/in/naveen-kumar-s-345372270/), [GitHub](https://github.com/snk568). Resume: [Resume (PDF)](https://drive.google.com/file/d/1YP7pzdErtW1_yTR83VMd6XPH3-8hdPNU/view?usp=sharing). His phone number is private; use email or LinkedIn. He is open to SDE, backend, full-stack and AI engineering roles.
+To contact or interview Naveen Kumar Sivakumar: email [snknaveen9629@gmail.com](mailto:snknaveen9629@gmail.com), [LinkedIn](https://www.linkedin.com/in/naveen-kumar-s-345372270/), [GitHub](https://github.com/snk568). Resume: [Resume (PDF)](https://drive.google.com/file/d/1YP7pzdErtW1_yTR83VMd6XPH3-8hdPNU/view?usp=sharing). His phone number is private; use email or LinkedIn. He is open to new opportunities.
 
 **Sample questions:** How can I contact Naveen? · Where is Naveen's resume? · How do I hire Naveen?

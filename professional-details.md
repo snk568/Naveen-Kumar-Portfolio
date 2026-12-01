@@ -111,7 +111,7 @@ Coursework: Data Structures & Algorithms, Object-Oriented Programming, Database 
 
 # Contact & Profiles
 
-* **Open to:** SDE, Backend, Full-stack, and AI engineering roles
+* **Status:** Open to opportunities
 * **Email:** [snknaveen9629@gmail.com](mailto:snknaveen9629@gmail.com)
 * **LinkedIn:** [https://www.linkedin.com/in/naveen-kumar-s-345372270/](https://www.linkedin.com/in/naveen-kumar-s-345372270/)
 * **GitHub:** [https://github.com/snk568](https://github.com/snk568)

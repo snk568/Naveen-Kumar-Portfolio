@@ -413,7 +413,7 @@ export const portfolioData: PortfolioData = {
     ],
   },
   contact: {
-    text: "I'm open to SDE, backend, full-stack and AI engineering roles. If you're hiring, or want to talk through something you're building, email is the fastest way to reach me.",
+    text: "I'm open to new opportunities. If you're hiring, or want to talk through something you're building, email is the fastest way to reach me.",
     email: "snknaveen9629@gmail.com",
     github: "https://github.com/snk568",
     linkedin: "https://www.linkedin.com/in/naveen-kumar-s-345372270/",

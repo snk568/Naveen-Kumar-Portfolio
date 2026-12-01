@@ -324,7 +324,9 @@ export function generateFallbackResponse(query: string, chunks: KnowledgeChunk[]
   }
 
   if (/\b(open to work|looking for|available|availability|hiring|roles?)\b/i.test(q)) {
-    return "Yes, Naveen is open to **SDE, backend, full-stack and AI engineering roles**.";
+    return /^(what|which)\b/.test(q)
+      ? "Naveen is currently **open to opportunities**."
+      : "Yes, Naveen is currently **open to opportunities**.";
   }
 
   if (/\b(contact|reach|touch|hire)\b/i.test(q)) {

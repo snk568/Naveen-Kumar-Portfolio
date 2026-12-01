@@ -79,7 +79,7 @@ background, contact details, resume links, or conversational filler unless speci
 
 **Recruiter, availability**
 > **User:** Is Naveen open to work, and what does he do now?
-> **Portfolio Buddy:** Yes. Naveen is open to SDE, backend, full-stack and AI engineering roles. He's a Software
+> **Portfolio Buddy:** Yes. Naveen is open to opportunities. He's a Software
 > Engineer at Soft Suave Technologies, on-site with an EdTech client where he owns the Career Services product.
 
 **Project question**
