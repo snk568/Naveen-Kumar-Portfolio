@@ -56,8 +56,10 @@ export function project([x, y, z]: Vec3): [number, number] {
 export interface LaidOutNode extends SystemNode {
   position: Vec3;
   screen: [number, number];
-  /** Label anchor as a percentage of the figure box. */
+  /** Label anchor (just under the shape) as a percentage of the figure box. */
   labelAt: { left: number; top: number };
+  /** Top edge of the shape, as a percentage of the figure box. */
+  topEdge: number;
 }
 
 function build() {
@@ -105,6 +107,7 @@ function build() {
         left: ((screen[0] - bounds.minX) / bounds.width) * 100,
         top: ((bounds.maxY - (screen[1] - shapeDrop(node.shape) - LABEL_GAP)) / bounds.height) * 100,
       },
+      topEdge: ((bounds.maxY - (screen[1] + shapeDrop(node.shape))) / bounds.height) * 100,
     };
   });
 

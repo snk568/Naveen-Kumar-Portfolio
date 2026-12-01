@@ -16,6 +16,7 @@ const TONE = {
 };
 
 const ISO_Y = 1 / Math.sqrt(3);
+const STROKE_TRANSITION = { transition: "stroke 300ms ease, stroke-width 300ms ease" };
 
 function toSvg(point: Vec3): [number, number] {
   const [x, y] = project(point);
@@ -38,7 +39,7 @@ function Shape({ node, active }: { node: LaidOutNode; active: boolean }) {
   const b = height / 2;
   const c = node.position;
   const stroke = active ? TONE.accent : TONE.line;
-  const common = { stroke, strokeWidth: 1, vectorEffect: "non-scaling-stroke" as const, strokeLinejoin: "round" as const };
+  const common = { stroke, strokeWidth: 1, vectorEffect: "non-scaling-stroke" as const, strokeLinejoin: "round" as const, style: STROKE_TRANSITION };
 
   if (node.shape === "plate" || node.shape === "cube") {
     return (
@@ -118,6 +119,7 @@ export function SystemDiagramSvg({ activeId }: { activeId: string | null }) {
               strokeWidth={on ? 1.5 : 1}
               strokeDasharray={edge.async ? "4 3" : undefined}
               vectorEffect="non-scaling-stroke"
+              style={STROKE_TRANSITION}
             />
           );
         })}
@@ -130,7 +132,7 @@ export function SystemDiagramSvg({ activeId }: { activeId: string | null }) {
           key={node.id}
           style={{
             transform: node.id === activeId ? "translateY(-0.08px)" : undefined,
-            transition: "transform 200ms ease",
+            transition: "transform 300ms ease",
           }}
         >
           <Shape node={node} active={node.id === activeId} />

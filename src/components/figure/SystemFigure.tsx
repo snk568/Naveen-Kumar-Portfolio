@@ -46,7 +46,6 @@ export function SystemFigure() {
   const [hoverId, setHoverId] = useState<string | null>(null);
   const [pinnedId, setPinnedId] = useState<string | null>(null);
   const activeId = hoverId ?? pinnedId;
-  const active = activeId ? SYSTEM.byId[activeId] : null;
 
   const isDesktop = useSyncExternalStore(desktop.subscribe, desktop.get, serverFalse);
   const prefersReducedMotion = useSyncExternalStore(reducedMotion.subscribe, reducedMotion.get, serverFalse);
@@ -83,14 +82,27 @@ export function SystemFigure() {
   const showingScene = show3D && sceneReady;
   const { width, height } = SYSTEM.bounds;
 
-  const togglePin = (id: string) => setPinnedId((current) => (current === id ? null : id));
+  // The card keeps the last component while it fades out, so it never empties mid-transition.
+  const [lastShownId, setLastShownId] = useState<string | null>(null);
+  const hover = (id: string | null) => {
+    setHoverId(id);
+    if (id) setLastShownId(id);
+  };
+  const togglePin = (id: string) => {
+    setLastShownId(id);
+    setPinnedId((current) => (current === id ? null : id));
+  };
+  const shownId = activeId ?? lastShownId;
+  const shown = shownId ? SYSTEM.byId[shownId] : null;
+  const cardVisible = activeId !== null;
+  // Top-row components get the card below their label; lower ones get it above the shape.
+  const below = shown ? shown.v <= 1 : true;
 
   return (
     <figure className="border border-border bg-card/40">
-      <div className="flex items-center justify-between gap-4 border-b border-border px-4 py-2.5 font-mono text-[10px] uppercase tracking-[0.2em] text-muted">
-        <span>{t.figure.label}</span>
-        <span>{t.figure.title}</span>
-      </div>
+      <figcaption className="border-b border-border px-4 py-2.5 font-mono text-[10px] uppercase tracking-[0.2em] text-muted">
+        {t.figure.title}
+      </figcaption>
 
       <div
         ref={stage}
@@ -112,7 +124,7 @@ export function SystemFigure() {
             <SystemScene
               activeId={activeId}
               animate={inView && !prefersReducedMotion}
-              onHover={setHoverId}
+              onHover={hover}
               onSelect={togglePin}
               onClear={() => setPinnedId(null)}
               onReady={() => setSceneReady(true)}
@@ -133,12 +145,12 @@ export function SystemFigure() {
                 <button
                   type="button"
                   aria-pressed={pinnedId === node.id}
-                  onMouseEnter={() => setHoverId(node.id)}
-                  onMouseLeave={() => setHoverId(null)}
-                  onFocus={() => setHoverId(node.id)}
-                  onBlur={() => setHoverId(null)}
+                  onMouseEnter={() => hover(node.id)}
+                  onMouseLeave={() => hover(null)}
+                  onFocus={() => hover(node.id)}
+                  onBlur={() => hover(null)}
                   onClick={() => togglePin(node.id)}
-                  className={`pointer-events-auto whitespace-nowrap border bg-background/85 px-1 py-px font-mono text-[9px] uppercase sm:px-1.5 sm:text-[10px] tracking-[0.1em] transition-colors focus-visible:outline-offset-1 ${
+                  className={`pointer-events-auto whitespace-nowrap border bg-background/85 px-1 py-px font-mono text-[9px] uppercase tracking-[0.1em] transition-colors duration-300 focus-visible:outline-offset-1 sm:px-1.5 sm:text-[10px] ${
                     isActive ? "border-primary/50 text-primary" : "border-transparent text-muted hover:text-foreground"
                   }`}
                 >
@@ -148,37 +160,34 @@ export function SystemFigure() {
             );
           })}
         </ul>
-      </div>
 
-      <figcaption className="min-h-[9.5rem] border-t border-border px-4 py-3.5" aria-live="polite">
-        {active ? (
-          <div className="space-y-2">
-            <p className="font-display text-base font-bold tracking-tight text-foreground">{active.name}</p>
-            <p className="text-sm font-light leading-relaxed text-muted">{active.note}</p>
-            <p className="font-mono text-[10px] uppercase tracking-[0.15em] text-muted">
-              {t.figure.usedIn}: <span className="text-primary">{active.usedIn.join(" · ")}</span>
-            </p>
-          </div>
-        ) : (
-          <div className="space-y-4">
-            <p className="text-sm font-light leading-relaxed text-muted">{t.figure.hint}</p>
-            <ul className="flex flex-wrap gap-x-5 gap-y-2 font-mono text-[10px] uppercase tracking-[0.12em] text-muted" aria-label={t.figure.key}>
-              <li className="flex items-center gap-2">
-                <span className="h-px w-5 bg-[var(--iso-line)]" aria-hidden="true" />
-                {t.figure.keySync}
-              </li>
-              <li className="flex items-center gap-2">
-                <span className="w-5 border-t border-dashed border-[var(--iso-line)]" aria-hidden="true" />
-                {t.figure.keyAsync}
-              </li>
-              <li className="flex items-center gap-2">
-                <span className="h-1.5 w-1.5 rounded-full bg-primary" aria-hidden="true" />
-                {t.figure.keyPacket}
-              </li>
-            </ul>
+        {/* Hover card: fades in next to the component and glides between components. */}
+        {shown && (
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute z-10 w-[17rem] max-w-[calc(100%-1rem)] border border-border border-l-2 border-l-primary bg-background px-3.5 py-3 shadow-[0_10px_30px_-15px_rgba(0,0,0,0.6)] transition-[opacity,transform,left,top] duration-300 ease-out"
+            style={{
+              left: `clamp(0.5rem, calc(${shown.labelAt.left}% - 8.5rem), calc(100% - 17.5rem))`,
+              top: below ? `calc(${shown.labelAt.top}% + 1.6rem)` : `calc(${shown.topEdge}% - 0.6rem)`,
+              opacity: cardVisible ? 1 : 0,
+              transform: `translateY(calc(${below ? "0%" : "-100%"} + ${cardVisible ? 0 : below ? -6 : 6}px))`,
+            }}
+          >
+            <div key={shown.id} className="figure-fade space-y-1.5">
+              <p className="font-display text-sm font-bold tracking-tight text-foreground">{shown.name}</p>
+              <p className="text-xs font-light leading-relaxed text-muted">{shown.note}</p>
+              <p className="font-mono text-[9px] uppercase tracking-[0.15em] text-muted">
+                {t.figure.usedIn}: <span className="text-primary">{shown.usedIn.join(" · ")}</span>
+              </p>
+            </div>
           </div>
         )}
-      </figcaption>
+
+        {/* Screen readers get the same details through a live region. */}
+        <p className="sr-only" aria-live="polite">
+          {activeId && shown ? `${shown.name}. ${shown.note} ${t.figure.usedIn}: ${shown.usedIn.join(", ")}.` : ""}
+        </p>
+      </div>
     </figure>
   );
 }

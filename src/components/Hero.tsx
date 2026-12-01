@@ -61,7 +61,7 @@ export function Hero({ experience }: { experience: string }) {
             </span>
           </motion.div>
 
-          <motion.div variants={item} className="space-y-6">
+          <div className="space-y-6">
             <h1
               id="hero-name"
               className="font-display text-5xl font-bold leading-[0.92] tracking-tighter text-foreground sm:text-7xl lg:text-[5.25rem]"
@@ -71,7 +71,7 @@ export function Hero({ experience }: { experience: string }) {
             <p className="max-w-xl text-lg font-light leading-relaxed tracking-tight text-muted md:text-xl">
               {portfolioData.tagline}
             </p>
-          </motion.div>
+          </div>
 
           <motion.div variants={item} className="flex flex-col gap-3 sm:flex-row sm:items-center">
             <a
