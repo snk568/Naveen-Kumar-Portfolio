@@ -120,12 +120,13 @@ export const portfolioData: PortfolioData = {
   siteUrl: "https://naveenkumars-portfolio.vercel.app",
   tagline:
     "I build full-stack products with Node.js, NestJS, React and Python: real-time features, event-driven services, and LLM features grounded with RAG.",
+  // Summary and About stay general; project specifics live in `experience` and `projects`.
   summary:
-    "Full-stack software engineer with 2+ years of experience building products with Node.js, NestJS, React, and Python. I own the Career Services module of a multi-institution EdTech platform, from requirements through release, and mentor junior developers on the team.",
+    "Full-stack software engineer with 2+ years of experience building and shipping production web applications with Node.js, NestJS, React, and Python. Experienced across the stack, from REST APIs, microservices, and event-driven systems to real-time features, caching, payment integrations, and cloud deployments on AWS and GCP. Builds LLM-powered features with RAG, owns work end to end from requirements through release, and mentors junior developers.",
   about: [
-    "I'm a full-stack software engineer at Soft Suave Technologies in Chennai. I work on-site with an EdTech client, where I own the Career Services module of a multi-institution platform from requirements through release, and mentor the junior developers on the team.",
-    "Before that I worked on a real-time signage platform that manages 100,000+ screens and on a microservices-based e-commerce platform. My recent work includes LLM features with RAG, payment integrations, Redis caching, and deployments on GCP and AWS.",
-    "I like owning the whole path of a feature: working out the business logic with stakeholders, sharing workflow and UI ideas with designers, and then shipping the backend and frontend that make it real.",
+    "I'm a full-stack software engineer based in Chennai with 2+ years of experience building and shipping production web applications. I work across the stack: backend services and APIs in Node.js and NestJS, frontends in React and Next.js, and the data, messaging, and cloud pieces that connect them.",
+    "Much of my work is the kind products rely on every day: real-time features, event-driven services, caching, payment flows, and deployments on AWS and GCP. More recently I've been building LLM-powered features grounded with retrieval-augmented generation (RAG).",
+    "I like owning work from start to finish: working out the business logic with stakeholders, shaping workflows with designers, building it, and supporting it once it's live. I also mentor junior developers and review code, and I pick up new tools quickly when a problem calls for them.",
   ],
   principles: [
     {
@@ -296,7 +297,7 @@ export const portfolioData: PortfolioData = {
   philosophy:
     "I believe great software is built through continuous learning, thoughtful engineering, and a commitment to solving real-world problems with scalable, reliable, and maintainable solutions.",
   spokenLanguages: ["English", "Tamil", "Kannada"],
-  resumeUrl: "https://drive.google.com/file/d/1YP7pzdErtW1_yTR83VMd6XPH3-8hdPNU/view?usp=sharing",
+  resumeUrl: "https://drive.google.com/file/d/1qmxBJUezSjfB_UFNXeuW-2kbpiNgKIR5/view?usp=sharing",
   systemMap: {
     tiers: ["Edge", "Services", "Data", "AI"],
     nodes: [
