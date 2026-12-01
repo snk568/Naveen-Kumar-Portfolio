@@ -43,7 +43,7 @@ export default function Image() {
         <div style={{ display: "flex", flexDirection: "column", gap: 28 }}>
           <div style={{ fontSize: 92, fontWeight: 700, letterSpacing: -3, lineHeight: 1 }}>{portfolioData.name}</div>
           <div style={{ fontSize: 32, color: COLORS.muted, lineHeight: 1.4, maxWidth: 940 }}>
-            Full-stack engineer building real-time systems, event-driven services, and LLM features with RAG.
+            Designing and shipping production-grade software: scalable APIs and microservices, real-time and event-driven systems, and AI features powered by LLMs and RAG.
           </div>
         </div>
 

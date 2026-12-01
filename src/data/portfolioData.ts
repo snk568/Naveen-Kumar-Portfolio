@@ -119,7 +119,7 @@ export const portfolioData: PortfolioData = {
   location: "Chennai, Tamil Nadu, India",
   siteUrl: "https://naveenkumars-portfolio.vercel.app",
   tagline:
-    "I build full-stack products with Node.js, NestJS, React and Python: real-time features, event-driven services, and LLM features grounded with RAG.",
+    "I design and ship production-grade software end to end: scalable APIs and microservices, real-time and event-driven systems, cloud-native deployments, and AI features powered by LLMs and RAG.",
   // Summary and About stay general; project specifics live in `experience` and `projects`.
   summary:
     "Full-stack software engineer with 2+ years of experience building and shipping production web applications with Node.js, NestJS, React, and Python. Experienced across the stack, from REST APIs, microservices, and event-driven systems to real-time features, caching, payment integrations, and cloud deployments on AWS and GCP. Builds LLM-powered features with RAG, owns work end to end from requirements through release, and mentors junior developers.",

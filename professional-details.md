@@ -9,7 +9,7 @@ Chennai, Tamil Nadu, India
 
 ### Tagline
 
-**I build full-stack products with Node.js, NestJS, React and Python: real-time features, event-driven services, and LLM features grounded with RAG.**
+**I design and ship production-grade software end to end: scalable APIs and microservices, real-time and event-driven systems, cloud-native deployments, and AI features powered by LLMs and RAG.**
 
 ---
 
