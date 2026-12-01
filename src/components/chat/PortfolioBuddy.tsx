@@ -12,7 +12,10 @@ import {
   ChevronDown,
   ArrowUpRight,
 } from "lucide-react";
-import { MarkdownContent } from "./MarkdownContent";
+import dynamic from "next/dynamic";
+
+// The markdown renderer (react-markdown + remark) only loads once the chat is opened.
+const MarkdownContent = dynamic(() => import("./MarkdownContent").then((m) => m.MarkdownContent));
 
 interface Message {
   id: string;
@@ -23,7 +26,8 @@ interface Message {
 
 const SUGGESTED_QUESTIONS = [
   "What is Naveen's core tech stack?",
-  "Tell me about the CAMU & Phoenix projects",
+  "What has Naveen built with LLMs and RAG?",
+  "Tell me about the Career Services platform",
   "What did Naveen do at Soft Suave Technologies?",
   "Where can I view Naveen's resume?",
   "Is Naveen currently open to work?",
@@ -469,7 +473,7 @@ export function PortfolioBuddy() {
                   <div className="flex flex-wrap gap-1.5">
                     {[
                       { label: "🚀 Tech Stack", q: "What is Naveen's core tech stack?" },
-                      { label: "📁 Projects", q: "Tell me about the CAMU and Phoenix projects" },
+                      { label: "📁 Projects", q: "What projects has Naveen worked on?" },
                       { label: "💼 Soft Suave", q: "What did Naveen do at Soft Suave Technologies?" },
                       { label: "📄 Resume", q: "Where can I view Naveen's resume?" },
                       { label: "📬 Contact Info", q: "How can I contact Naveen for opportunities?" },
@@ -507,6 +511,7 @@ export function PortfolioBuddy() {
                     onChange={(e) => setInput(e.target.value)}
                     onKeyDown={handleKeyDown}
                     placeholder="Ask about Naveen's skills, projects..."
+                    maxLength={500}
                     disabled={isLoading}
                     className="w-full bg-transparent text-sm text-foreground placeholder:text-muted focus:outline-hidden disabled:opacity-60"
                     aria-label="Ask Portfolio Buddy a question"

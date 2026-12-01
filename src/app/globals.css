@@ -1,12 +1,23 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 :root {
   --background: #f4f7f6; /* Pale Ice Gray */
   --foreground: #0f121a; /* Deep Midnight Blue */
   --card: #eaeeed;       /* Cool ice gray card bg */
   --primary: #1f4e5b;    /* Deep Ocean Teal */
-  --muted: #5c6b73;      /* Muted Blue-Gray */
+  --primary-foreground: #f4f7f6;
+  --muted: #56646b;      /* Muted Blue-Gray (AA on background and card) */
   --border: #d1dbdb;     /* Border gray */
+
+  /* Isometric figure: three face tones, outline and link colours */
+  --iso-top: #fbfcfc;
+  --iso-right: #e3e8e7;
+  --iso-left: #d3dad9;
+  --iso-line: #8f9da3;
+  --iso-link: #b9c5c6;
+  --iso-dot: #d1dbdb;
 }
 
 .dark {
@@ -14,8 +25,16 @@
   --foreground: #f1f3f5; /* Cool Ice White */
   --card: #12151f;       /* Cool dark blue-gray card bg */
   --primary: #e9c46a;    /* Saffron Gold */
+  --primary-foreground: #0a0c10;
   --muted: #8e9aa8;      /* Muted cool blue-gray */
   --border: #212636;     /* Border cool blue */
+
+  --iso-top: #1f2432;
+  --iso-right: #161a25;
+  --iso-left: #10131b;
+  --iso-line: #4a5367;
+  --iso-link: #2c3344;
+  --iso-dot: #1a1e2a;
 }
 
 @theme inline {
@@ -23,12 +42,23 @@
   --color-foreground: var(--foreground);
   --color-card: var(--card);
   --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
   --color-muted: var(--muted);
   --color-border: var(--border);
 
   --font-sans: var(--font-plus-jakarta-sans), sans-serif;
   --font-display: var(--font-space-grotesk), sans-serif;
   --font-mono: var(--font-space-mono), monospace;
+}
+
+html {
+  color-scheme: light;
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+html.dark {
+  color-scheme: dark;
 }
 
 body {
@@ -38,12 +68,34 @@ body {
   transition: background-color 0.3s ease, color 0.3s ease;
 }
 
-html {
-  scroll-behavior: smooth;
-}
-
 ::selection {
   background-color: var(--primary);
-  color: var(--background);
+  color: var(--primary-foreground);
 }
 
+:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
+}
+
+/* Engineering-paper dot grid behind the architecture figure */
+.figure-grid {
+  background-color: var(--background);
+  background-image: radial-gradient(var(--iso-dot) 1px, transparent 1.2px);
+  background-size: 18px 18px;
+  background-position: 9px 9px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

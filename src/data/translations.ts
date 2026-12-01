@@ -5,45 +5,60 @@ export const translations = {
       experience: "Experience",
       projects: "Projects",
       skills: "Skills",
-      contact: "Contact"
+      contact: "Contact",
+      resume: "Resume",
+      menu: "Toggle navigation menu",
     },
     hero: {
-      role: "Software Engineer",
       ctaPrimary: "View Projects",
       ctaSecondary: "Get in Touch",
       ctaResume: "Download Resume",
-      statusOpenToWork: "Open to Opportunities"
+      statusOpenToWork: "Open to SDE · Backend · Full-stack · AI roles",
+      currentlyAt: "Currently at",
+    },
+    figure: {
+      label: "Fig. 01",
+      title: "Systems I build on",
+      hint: "Hover or tap a component to see where I've used it.",
+      usedIn: "Used in",
+      legend: "Components in the diagram",
+      key: "Diagram key",
+      keySync: "Request",
+      keyAsync: "Async queue",
+      keyPacket: "Request in flight",
     },
     sections: {
       about: "About Me",
       principles: "Engineering Principles",
       experience: "Work Experience",
+      education: "Education",
       projects: "Featured Projects",
+      alsoBuilt: "Also built",
       skills: "Technical Skills",
-      expertise: "Core Pillars",
-      exploring: "Active Research",
-      contact: "Get in Touch"
+      exploring: "Currently Exploring",
+      contact: "Get in Touch",
+    },
+    experience: {
+      current: "Current",
+      projects: "Projects in this role",
     },
     projects: {
-      keyContributions: "Key Contributions",
+      keyContributions: "What I did",
       technologies: "Technologies",
-      liveDemo: "Live Demo",
-      sourceCode: "Source Code"
+      viewCode: "View code",
     },
     theme: {
-      toggle: "Toggle Theme",
-      light: "Light Theme",
-      dark: "Dark Theme"
+      toggle: "Toggle theme",
+      light: "Switch to light theme",
+      dark: "Switch to dark theme",
     },
     contact: {
-      buttonLabel: "Send an Email",
-      github: "GitHub Profile",
-      linkedin: "LinkedIn Connection"
+      emailLabel: "Email",
     },
     footer: {
-      copyright: "© {year} Naveen Kumar Sivakumar. All rights reserved."
-    }
-  }
+      copyright: "© {year} Naveen Kumar Sivakumar.",
+    },
+  },
 };
 
 export type Translations = typeof translations.en;

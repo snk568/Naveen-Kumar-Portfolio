@@ -2,17 +2,47 @@ import { retrieveContext, buildAugmentedPrompt, generateFallbackResponse } from 
 
 export const runtime = "nodejs";
 
+const MAX_MESSAGE_LENGTH = 500;
+const MAX_HISTORY_TURNS = 6;
+const MAX_HISTORY_ENTRY_LENGTH = 1000;
+
+type HistoryEntry = { role: string; content: string };
+
+function sanitizeHistory(raw: unknown): HistoryEntry[] {
+  if (!Array.isArray(raw)) return [];
+  return raw
+    .filter(
+      (h): h is HistoryEntry =>
+        typeof h === "object" &&
+        h !== null &&
+        typeof (h as HistoryEntry).role === "string" &&
+        typeof (h as HistoryEntry).content === "string"
+    )
+    .slice(-MAX_HISTORY_TURNS)
+    .map((h) => ({
+      role: h.role === "user" ? "user" : "assistant",
+      content: h.content.slice(0, MAX_HISTORY_ENTRY_LENGTH),
+    }));
+}
+
 export async function POST(req: Request) {
   try {
     const body = await req.json();
-    const message = body?.message?.trim();
-    const history = body?.history || [];
+    const message = typeof body?.message === "string" ? body.message.trim() : "";
+    const history = sanitizeHistory(body?.history);
 
     if (!message) {
       return new Response(JSON.stringify({ error: "Message is required" }), {
         status: 400,
         headers: { "Content-Type": "application/json" },
       });
+    }
+
+    if (message.length > MAX_MESSAGE_LENGTH) {
+      return new Response(
+        JSON.stringify({ error: `Please keep questions under ${MAX_MESSAGE_LENGTH} characters.` }),
+        { status: 413, headers: { "Content-Type": "application/json" } }
+      );
     }
 
     // 1. Retrieve most relevant context chunks from knowledge base
@@ -25,10 +55,10 @@ export async function POST(req: Request) {
     if (apiKey) {
       try {
         const geminiRes = await fetch(
-          `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:streamGenerateContent?alt=sse&key=${apiKey}`,
+          "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:streamGenerateContent?alt=sse",
           {
             method: "POST",
-            headers: { "Content-Type": "application/json" },
+            headers: { "Content-Type": "application/json", "x-goog-api-key": apiKey },
             signal: AbortSignal.timeout(6000), // 6s timeout to prevent hanging on network latency
             body: JSON.stringify({
               contents: [

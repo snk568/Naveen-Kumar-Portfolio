@@ -22,7 +22,7 @@
 
 ### 1.1 The Fundamental Problem with Raw LLMs
 Large Language Models (like GPT-4o, Gemini 2.0, Claude 3.5, or Llama 3) have two major limitations when building personal or enterprise bots:
-1. **Knowledge Cutoffs & Zero Private Knowledge:** The model was trained on public internet data up to a specific cutoff date. It knows nothing about your private portfolio, recent work at Soft Suave Technologies, or your specific architectural decisions in CAMU and Phoenix.
+1. **Knowledge Cutoffs & Zero Private Knowledge:** The model was trained on public internet data up to a specific cutoff date. It knows nothing about your private portfolio, recent work at Soft Suave Technologies, or your specific architectural decisions in Career Services and Phoenix.
 2. **Hallucination:** When asked about something unfamiliar, an LLM predicts probable-sounding words rather than acknowledging ignorance. If an interviewer asks *"Does Naveen know Rust and Kubernetes?"*, a naive model might confidently invent a fictional 5-year track record.
 
 ### 1.2 Fine-Tuning vs. Prompt Stuffing vs. RAG
@@ -52,7 +52,7 @@ Large Language Models (like GPT-4o, Gemini 2.0, Claude 3.5, or Llama 3) have two
 ┌────────────────────────┐      ┌────────────────────────┐      ┌────────────────────────┐
 │ User Question:         │ ───► │ Convert Question       │ ───► │ Cosine Similarity      │
 │ "What did Naveen build │      │ into Vector Embedding  │      │ Search in ChromaDB     │
-│  in the CAMU project?" │      └────────────────────────┘      └───────────┬────────────┘
+│  in Phoenix?"          │      └────────────────────────┘      └───────────┬────────────┘
 └────────────────────────┘                                                  │
                                                                             ▼ Top 3 Chunks
 ┌────────────────────────┐      ┌────────────────────────┐      ┌────────────────────────┐
@@ -114,7 +114,7 @@ ChromaDB is an open-source, AI-native vector database designed for simplicity an
 4. **Item Structure:**
    When you add a record to Chroma, you supply:
    - `ids`: Unique string (e.g. `"project_camu"`)
-   - `documents`: The actual text paragraph (e.g. `"In the CAMU project, Naveen..."`)
+   - `documents`: The actual text paragraph (e.g. `"In Phoenix, Naveen built NestJS microservices..."`)
    - `metadatas`: Key-value dictionary for filtering (e.g. `{"category": "projects", "tech": "React, Node.js"}`)
 
 ---
@@ -222,16 +222,16 @@ You can now test semantic search directly in your terminal!
 Test how Chroma calculates distance and finds the most relevant passage:
 
 ```bash
-python3 scripts/rag_query.py --search-only "What did Naveen do in CAMU?"
+python3 scripts/rag_query.py --search-only "What did Naveen build in Phoenix?"
 ```
 
 Sample output:
 ```text
 ==================================================
 Top Retrieved Context (Score / Distance: 0.18):
-Title: Featured Project - CAMU Enterprise Education & Career Management Platform
-Category: projects
-Content: Project Name: CAMU. Subtitle: Enterprise Education & Career Management...
+Title: Featured Project - Phoenix E-commerce Microservices Platform
+Category: project
+Content: Phoenix: a microservices-based e-commerce platform. Naveen worked mainly on the backend...
 ==================================================
 ```
 
