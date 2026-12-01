@@ -107,7 +107,7 @@ def main():
 
     # 7. Quick Smoke Test
     print("\n🔍 Running quick verification test...")
-    test_query = "What did Naveen do in CAMU?"
+    test_query = "What did Naveen build in Career Services?"
     results = collection.query(
         query_texts=[test_query],
         n_results=2

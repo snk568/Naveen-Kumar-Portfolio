@@ -2,249 +2,102 @@
 
 ## Software Engineer
 
+Chennai, Tamil Nadu, India
+
+> Source of truth for the site's content. Mirrors the resume dated December 2026.
+> The site itself reads from `src/data/portfolioData.ts`; keep the two in sync.
+
 ### Tagline
 
-**Building scalable software with clean architecture, modern technologies, and a passion for continuous learning.**
+**I build full-stack products with Node.js, NestJS, React and Python: real-time features, event-driven services, and LLM features grounded with RAG.**
 
 ---
 
 # Professional Summary
 
-Software Engineer with 2 years of experience developing scalable, reliable, and high-performance software solutions. Passionate about building clean, maintainable applications with modern technologies while continuously learning and adapting to new tools, frameworks, and engineering practices. Experienced in delivering end-to-end features, solving complex technical challenges, and collaborating effectively in fast-paced development environments to create impactful software.
+Full-stack software engineer with 2+ years of experience building products with Node.js, NestJS, React, and Python. Currently own the Career Services module of a multi-institution EdTech platform, from requirements through release, and mentor junior developers on the team. Previously worked on a real-time signage platform managing 100,000+ screens and a microservices-based e-commerce platform. Recent work includes LLM features with RAG, payment integrations, Redis caching, and deployments on GCP and AWS.
 
 ---
 
 # About Me
 
-I'm a Software Engineer passionate about building scalable, reliable, and user-focused software. I enjoy solving complex technical challenges, designing efficient systems, and transforming ideas into impactful digital solutions.
+I'm a full-stack software engineer at Soft Suave Technologies in Chennai. I work on-site with an EdTech client, where I own the Career Services module of a multi-institution platform from requirements through release, and mentor the junior developers on the team.
 
-I have experience working across the full software development lifecycle—from understanding business requirements and designing scalable architectures to developing, deploying, optimizing, and maintaining applications. I enjoy learning new technologies, adapting quickly to different tech stacks, and continuously improving my engineering skills to build better products.
+Before that I worked on a real-time signage platform that manages 100,000+ screens and on a microservices-based e-commerce platform. My recent work includes LLM features with RAG, payment integrations, Redis caching, and deployments on GCP and AWS.
+
+I like owning the whole path of a feature: working out the business logic with stakeholders, sharing workflow and UI ideas with designers, and then shipping the backend and frontend that make it real.
 
 ---
 
 # Experience
 
 ## Software Engineer
-**Soft Suave Technologies**  
-**Location:** Chennai, Tamil Nadu, India  
-**Experience:** 2+ Years  
-Soft Suave Technologies is an AI-enabled product engineering and IT services company headquartered in Chennai, India. Contributed to the design, development, and maintenance of modern web applications by building scalable features, developing backend services, integrating cloud technologies (AWS S3, CloudFront, GCP), optimizing MongoDB and MySQL application performance, and collaborating with cross-functional teams to deliver reliable, production-ready enterprise software.
+**Soft Suave Technologies**, Chennai, India
+**September 2024 – Present**
 
-## Summer Web Development Intern
-**Vyugam Solutions**  
-**Location:** Hosur, Tamil Nadu, India  
-**Experience:** Jun 2023 – Jul 2023  
-Contributed to multiple facets of web development using a skill set that includes HTML, CSS, MySQL, and CodeIgniter. Communicated with team members about project status and addressed technical issues as they arose.
+An AI-enabled product engineering and IT services company. On-site with an EdTech client.
+
+### Career Services Platform (EdTech product, on-site at client)
+* Own development of the Career Services product end to end, covering placement workflows, student and employer portals, and dashboards, built to scale across multiple institutions.
+* Work with client stakeholders to define business logic and requirements, and share workflow and UI/UX ideas with the design team.
+* Mentor junior developers and review their code across Career Services and AI Content Studio.
+* Added real-time notifications using WebSockets, Socket.IO, and Firebase, and Redis caching to speed up API responses.
+* Used AWS SNS and SQS for event-driven messaging and queue-based processing between services.
+* Built a RAG pipeline on ChromaDB for Career Services, currently in beta.
+* Migrated legacy AngularJS modules to React.
+* Wrote the CI/CD deployment scripts; frontend assets are stored in AWS S3 and served through CloudFront.
+
+### AI Content Studio (EdTech, LLM, RAG)
+* Led the AI course generator: the learner chooses how many hours to study, and the model builds a full course with matching depth, using the OpenAI and Gemini APIs.
+* Built the RAG pipeline (ChromaDB) behind content and question generation, and tuned prompts to improve output quality.
+
+### Phoenix (E-commerce, microservices)
+* Worked mainly on the backend, building NestJS microservices for catalogue, cart, and checkout, with some Next.js frontend work. Deployed on GCP with Docker.
+* Integrated payment gateways and payment providers into the checkout flow, and used BigQuery for log and subscription management.
+
+### Bulletin (Real-time digital signage)
+* Developed features for a real-time signage platform that manages 100,000+ lead and advertising screens, built on Node.js and Firebase.
+* Added Algolia search with faceted filters across screen and content categories to make search faster.
+* Worked on migrating the frontend from AngularJS to Angular.
+
+---
+
+# Also Built
+
+* **Portfolio Buddy**: the assistant on this site. Retrieves from a curated knowledge base and streams grounded answers from Gemini, with a local fallback. (https://github.com/snk568/Naveen-Kumar-Portfolio)
+* **Clipboard History for Ubuntu**: Windows-style clipboard history for GNOME (Super+V to search, pin, and paste). (https://github.com/snk568/ubuntu-clipboard-history-custom-genome)
 
 ---
 
 # Education
 
-## Bachelor of Engineering (B.E.) in Computer Science and Engineering
-**Government College of Engineering Bargur**, Krishnagiri, Tamil Nadu  
-**Duration:** 2020 – 2024  
-**Score:** 87.70% (First Class with Distinction)  
-**Core Coursework:** Data Structures & Algorithms, Object-Oriented Programming, Database Management Systems, Operating Systems, Distributed Systems.
-
-## Higher Secondary Certificate (HSC)
-**Government Higher Secondary School Muthugapatti**, Namakkal, Tamil Nadu  
-**Duration:** 2019 – 2020  
-**Score:** 79.83% (Secured School First in HSC examination)
-
-## Secondary School Leaving Certificate (SSLC)
-**Government Higher Secondary School Muthugapatti**, Namakkal, Tamil Nadu  
-**Duration:** 2017 – 2018  
-**Score:** 89.80%
-
----
-
-# Featured Projects
-
-## CAMU
-
-### Enterprise Education & Career Management Platform
-
-A comprehensive platform that streamlines education management, career services, campus placements, employer engagement, and student interactions through a unified digital experience.
-
-**Key Contributions**
-
-* Developed and enhanced multiple application modules.
-* Built scalable backend APIs and business workflows.
-* Designed responsive and intuitive user interfaces.
-* Integrated cloud-based file management solutions.
-* Optimized database queries and application performance.
-* Contributed to AI-powered feature development and product enhancements.
-* Worked on messaging, notifications, and opportunity management modules.
-
-**Technologies**
-
-React • Angular • Node.js • MongoDB • AWS S3 • CloudFront • Firebase
-
----
-
-## Phoenix
-
-### Modern E-Commerce Platform
-
-A scalable e-commerce platform designed to deliver a seamless online shopping experience with secure services, modern architecture, and high-performance applications.
-
-**Key Contributions**
-
-* Developed scalable frontend and backend features.
-* Built secure RESTful APIs and business workflows.
-* Integrated Google Cloud Platform services.
-* Containerized applications using Docker.
-* Improved application performance and code maintainability.
-* Collaborated on feature development, testing, and production releases.
-
-**Technologies**
-
-Next.js • NestJS • TypeScript • Google Cloud Platform (GCP) • Docker
-
----
-
-## Bulletin
-
-### Digital Signage & Advertising Management Platform
-
-A centralized web application for managing, scheduling, and publishing digital advertisements and announcements across multiple display screens in real time.
-
-**Key Contributions**
-
-* Developed and maintained core application features.
-* Built backend APIs for content and screen management.
-* Integrated Firebase for real-time synchronization.
-* Implemented advertisement scheduling and management workflows.
-* Resolved production issues and improved system stability.
-* Enhanced application performance and user experience.
-
-**Technologies**
-
-AngularJS • Node.js • Firebase • JavaScript
+## B.E. Computer Science and Engineering
+**Government College of Engineering, Bargur**, Krishnagiri, Tamil Nadu
+**2020 – 2024** · CGPA 8.77 · First Class with Distinction
+Coursework: Data Structures & Algorithms, Object-Oriented Programming, Database Management Systems, Operating Systems, Distributed Systems.
 
 ---
 
 # Technical Skills
 
-## Languages
-
-* JavaScript (ES6+)
-* TypeScript
-* Python
-* Go
-* HTML5
-* CSS3
-
----
-
-## Frontend
-
-* React
-* Next.js
-* Angular
-* AngularJS
-* Tailwind CSS
-
----
-
-## Backend
-
-* Node.js
-* Express.js
-* NestJS
-* FastAPI
-
----
-
-## API & Communication
-
-* REST APIs
-* GraphQL
-* WebSockets
-* Socket.IO
-
----
-
-## AI & Modern Technologies
-
-* Large Language Models (LLMs)
-* AI Integration
-* Prompt Engineering
-
----
-
-## Databases
-
-* MongoDB
-* MySQL
-* Firebase Firestore
-* Google BigQuery
-
----
-
-## Cloud & DevOps
-
-* AWS S3
-* AWS CloudFront
-* Google Cloud Platform (GCP)
-* Firebase
-* Docker
-
----
-
-## Development Tools
-
-* Git
-* GitHub
-* VS Code
-* Postman
-* MongoDB Compass
-
----
-
-# Core Expertise
-
-* Full Stack Development
-* Backend Engineering
-* REST API Development
-* Scalable Application Development
-* System Design
-* Database Design & Optimization
-* Authentication & Authorization
-* Cloud Integration
-* Performance Optimization
-* Real-Time Communication
-* AI Integration
-* Software Architecture
-* Feature Development
-* Production Support
-* Problem Solving
-
----
-
-# What I Bring
-
-* Strong analytical and problem-solving skills.
-* Ability to quickly learn and adapt to new technologies and business domains.
-* Passion for building clean, maintainable, and scalable software.
-* Experience delivering end-to-end features across frontend and backend.
-* Focus on application performance, reliability, and user experience.
-* Strong collaboration and communication skills within Agile teams.
-* Continuous learner with a passion for modern software engineering and AI.
+* **Languages:** JavaScript, TypeScript, Python, Java, Go
+* **Backend:** Node.js, NestJS, Express.js, FastAPI, REST APIs, GraphQL, Payment Gateway Integration
+* **Frontend:** React, Next.js, Angular, AngularJS, Tailwind CSS, Material UI, shadcn/ui
+* **Databases & Search:** MongoDB, PostgreSQL, MySQL, Redis, Firebase Firestore, BigQuery, Algolia
+* **AI & LLM:** LLM APIs (OpenAI, Gemini, Claude), LLM Integration, RAG, Prompt Engineering, ChromaDB (Vector DB)
+* **Messaging & Real-time:** RabbitMQ, WebSockets, Socket.IO, Firebase Cloud Messaging (Push Notifications)
+* **Cloud & DevOps:** GCP (Cloud Run, Artifact Registry, Pub/Sub, IAM), AWS (EC2, S3, CloudFront, SNS, SQS), Docker, CI/CD
+* **Testing & Tools:** Jest (Unit Testing), Claude Code (AI-Assisted Development), Git, Linux
+* **Core Concepts:** System Design, Data Structures & Algorithms, OOP, DBMS, Event-Driven Architecture, Caching
 
 ---
 
 # Currently Exploring
 
-* Artificial Intelligence
-* AI Agents
-* FastAPI
-* LangChain
-* GraphQL
-* Go
-* Distributed Systems
-* Advanced System Design
-* Cloud-Native Architectures
+* Artificial Intelligence Agents
+* Distributed Nodes & Systems
+* Advanced System Design Patterns
+* Cloud-Native Serverless Architectures
 * Retrieval-Augmented Generation (RAG)
 * Model Context Protocol (MCP)
 
@@ -258,12 +111,11 @@ AngularJS • Node.js • Firebase • JavaScript
 
 # Contact & Profiles
 
+* **Status:** Open to opportunities
 * **Email:** [snknaveen9629@gmail.com](mailto:snknaveen9629@gmail.com)
 * **LinkedIn:** [https://www.linkedin.com/in/naveen-kumar-s-345372270/](https://www.linkedin.com/in/naveen-kumar-s-345372270/)
 * **GitHub:** [https://github.com/snk568](https://github.com/snk568)
-* **LeetCode:** [https://leetcode.com/pattu_kuttyma/](https://leetcode.com/pattu_kuttyma/) (200+ Solved)
-* **HackerRank:** [https://www.hackerrank.com/profile/snknaveen2003](https://www.hackerrank.com/profile/snknaveen2003) (5-Star Problem Solving)
-* **Spoken Languages:** Fluent in English, Tamil, and Kannada.
-
----
-
+* **LeetCode:** [https://leetcode.com/pattu_kuttyma/](https://leetcode.com/pattu_kuttyma/)
+* **HackerRank:** [https://www.hackerrank.com/profile/snknaveen2003](https://www.hackerrank.com/profile/snknaveen2003)
+* **Resume:** [Google Drive (PDF)](https://drive.google.com/file/d/1YP7pzdErtW1_yTR83VMd6XPH3-8hdPNU/view?usp=sharing)
+* **Spoken Languages:** English, Tamil, Kannada

@@ -1,22 +1,50 @@
 import { NextResponse } from "next/server";
+import { portfolioData } from "@/data/portfolioData";
+
+const LIMITS = { name: 100, email: 254, message: 5000 };
+const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+function escapeHtml(value: string): string {
+  return value
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
+function field(value: unknown): string {
+  return typeof value === "string" ? value.trim() : "";
+}
 
 export async function POST(request: Request) {
   try {
-    const { name, email, message } = await request.json();
+    const body = await request.json();
+    const name = field(body?.name);
+    const email = field(body?.email);
+    const message = field(body?.message);
 
-    // Validation checks
+    // Honeypot: real visitors never see or fill this field. Pretend success so bots don't retry.
+    if (field(body?.company)) {
+      return NextResponse.json({ success: true });
+    }
+
     if (!name || !email || !message) {
-      return NextResponse.json(
-        { error: "Name, email, and message are required" },
-        { status: 400 }
-      );
+      return NextResponse.json({ error: "Name, email, and message are required" }, { status: 400 });
+    }
+
+    if (name.length > LIMITS.name || email.length > LIMITS.email || message.length > LIMITS.message) {
+      return NextResponse.json({ error: "One of the fields is too long" }, { status: 400 });
+    }
+
+    if (!EMAIL_PATTERN.test(email)) {
+      return NextResponse.json({ error: "Please enter a valid email address" }, { status: 400 });
     }
 
     const apiKey = process.env.RESEND_API_KEY;
-    const recipientEmail = process.env.CONTACT_EMAIL || "snknaveen9629@gmail.com";
-    const defaultSubject = `Contact Form: Message from ${name}`;
+    const recipientEmail = process.env.CONTACT_EMAIL || portfolioData.contact.email;
 
-    // Mocking submission if no Resend key is provided (useful for development)
+    // Without a Resend key (local development) the message is only logged.
     if (!apiKey) {
       console.log("\n--- MOCK CONTACT FORM SUBMISSION ---");
       console.log(`From: ${name} <${email}>`);
@@ -25,7 +53,6 @@ export async function POST(request: Request) {
       return NextResponse.json({ success: true, mock: true });
     }
 
-    // Real send action using Resend API
     const res = await fetch("https://api.resend.com/emails", {
       method: "POST",
       headers: {
@@ -35,24 +62,21 @@ export async function POST(request: Request) {
       body: JSON.stringify({
         from: "Portfolio Form <onboarding@resend.dev>",
         to: recipientEmail,
-        subject: defaultSubject,
-        html: `<p><strong>Sender Name:</strong> ${name}</p>
-               <p><strong>Sender Email:</strong> ${email}</p>
+        reply_to: email,
+        subject: `Portfolio contact: ${name.replace(/[\r\n]+/g, " ")}`,
+        html: `<p><strong>Name:</strong> ${escapeHtml(name)}</p>
+               <p><strong>Email:</strong> ${escapeHtml(email)}</p>
                <p><strong>Message:</strong></p>
-               <p>${message.replace(/\n/g, "<br>")}</p>`,
+               <p>${escapeHtml(message).replace(/\n/g, "<br>")}</p>`,
       }),
     });
 
     if (!res.ok) {
-      const err = await res.json();
-      return NextResponse.json({ error: err.message }, { status: 500 });
+      return NextResponse.json({ error: "Email service rejected the message" }, { status: 502 });
     }
 
     return NextResponse.json({ success: true });
   } catch {
-    return NextResponse.json(
-      { error: "Internal server error" },
-      { status: 500 }
-    );
+    return NextResponse.json({ error: "Internal server error" }, { status: 500 });
   }
 }
