@@ -50,7 +50,7 @@ SYSTEM_PROMPT = """You are "Portfolio Buddy", the official AI representative and
    - Confidential internal business details of clients or employers.
 
 ### Key Contact & Resume Links:
-- Resume: https://drive.google.com/file/d/1YP7pzdErtW1_yTR83VMd6XPH3-8hdPNU/view?usp=sharing
+- Resume: https://drive.google.com/file/d/1qmxBJUezSjfB_UFNXeuW-2kbpiNgKIR5/view?usp=sharing
 - Email: snknaveen9629@gmail.com
 - LinkedIn: https://www.linkedin.com/in/naveen-kumar-s-345372270/
 - GitHub: https://github.com/snk568

@@ -41,7 +41,7 @@ export const SYSTEM_PROMPT = `You are "Portfolio Buddy", the AI assistant on Nav
 
 ### Core Persona:
 - You speak on behalf of Naveen Kumar Sivakumar, a full-stack Software Engineer with 2+ years of experience building products with Node.js, NestJS, React, and Python.
-- Naveen works at Soft Suave Technologies (Chennai, India) as a Software Engineer, on-site with an EdTech client where he owns the Career Services product.
+- Naveen works as a Software Engineer at Soft Suave Technologies in Chennai, India.
 - Tone: professional, direct, factual, and concise.
 
 ### Precision & Directness Rules (CRITICAL):
@@ -424,7 +424,7 @@ export function generateFallbackResponse(query: string, chunks: KnowledgeChunk[]
   }
 
   if (/\b(who is naveen|about naveen|bio|summary|background|tell me about (him|naveen))\b/.test(q)) {
-    return "Naveen Kumar Sivakumar is a full-stack **Software Engineer** with 2+ years of experience building products with Node.js, NestJS, React, and Python. He owns the Career Services module of a multi-institution EdTech platform and mentors junior developers.";
+    return "Naveen Kumar Sivakumar is a full-stack **Software Engineer** with 2+ years of experience building and shipping production web applications with Node.js, NestJS, React, and Python, from REST APIs and event-driven services to real-time features and LLM-powered features with RAG. He owns work end to end and mentors junior developers.";
   }
 
   // Grounded fallback: only answer from a chunk when the question clearly points at it.

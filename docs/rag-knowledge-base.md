@@ -7,7 +7,7 @@
 
 `id: naveen_identity_and_status` · `category: profile`
 
-Naveen Kumar Sivakumar is a full-stack Software Engineer based in Chennai, Tamil Nadu, India, with 2+ years of experience. His current organization is Soft Suave Technologies, where he has worked as a Software Engineer since September 2024, on-site with an EdTech client. He is open to new opportunities. His resume is available at [Resume (PDF)](https://drive.google.com/file/d/1YP7pzdErtW1_yTR83VMd6XPH3-8hdPNU/view?usp=sharing). He can be contacted by email at snknaveen9629@gmail.com, on [LinkedIn](https://www.linkedin.com/in/naveen-kumar-s-345372270/) and on [GitHub](https://github.com/snk568).
+Naveen Kumar Sivakumar is a full-stack Software Engineer based in Chennai, Tamil Nadu, India, with 2+ years of experience. His current organization is Soft Suave Technologies, where he has worked as a Software Engineer since September 2024, on-site with an EdTech client. He is open to new opportunities. His resume is available at [Resume (PDF)](https://drive.google.com/file/d/1qmxBJUezSjfB_UFNXeuW-2kbpiNgKIR5/view?usp=sharing). He can be contacted by email at snknaveen9629@gmail.com, on [LinkedIn](https://www.linkedin.com/in/naveen-kumar-s-345372270/) and on [GitHub](https://github.com/snk568).
 
 **Sample questions:** What is Naveen's full name? · Who is Naveen Kumar Sivakumar? · Where does Naveen work currently? · Is Naveen open to work? · What roles is Naveen looking for?
 
@@ -15,7 +15,7 @@ Naveen Kumar Sivakumar is a full-stack Software Engineer based in Chennai, Tamil
 
 `id: naveen_summary_and_bio` · `category: profile`
 
-Professional summary: full-stack software engineer with 2+ years of experience building products with Node.js, NestJS, React, and Python. He owns the Career Services module of a multi-institution EdTech platform, from requirements through release, and mentors junior developers on the team. Previously he worked on a real-time signage platform managing 100,000+ screens and on a microservices-based e-commerce platform. Recent work includes LLM features with RAG, payment integrations, Redis caching, and deployments on GCP and AWS. Tagline: 'I build full-stack products with Node.js, NestJS, React and Python: real-time features, event-driven services, and LLM features grounded with RAG.' He likes owning the whole path of a feature: working out the business logic with stakeholders, sharing workflow and UI ideas with designers, and shipping the backend and frontend that make it real.
+Professional summary: full-stack software engineer with 2+ years of experience building and shipping production web applications with Node.js, NestJS, React, and Python. Experienced across the stack, from REST APIs, microservices, and event-driven systems to real-time features, caching, payment integrations, and cloud deployments on AWS and GCP. He builds LLM-powered features with RAG, owns work end to end from requirements through release, and mentors junior developers. Tagline: 'I design and ship production-grade software end to end: scalable APIs and microservices, real-time and event-driven systems, cloud-native deployments, and AI features powered by LLMs and RAG.' He likes owning work from start to finish: working out the business logic with stakeholders, shaping workflows with designers, building it, and supporting it once it's live. He picks up new tools quickly.
 
 **Sample questions:** Tell me about Naveen · Give me a summary of Naveen's background · What is Naveen's tagline?
 
@@ -151,6 +151,6 @@ Coding profiles: [LeetCode](https://leetcode.com/pattu_kuttyma/) and [HackerRank
 
 `id: contact_and_hiring_info` · `category: contact`
 
-To contact or interview Naveen Kumar Sivakumar: email [snknaveen9629@gmail.com](mailto:snknaveen9629@gmail.com), [LinkedIn](https://www.linkedin.com/in/naveen-kumar-s-345372270/), [GitHub](https://github.com/snk568). Resume: [Resume (PDF)](https://drive.google.com/file/d/1YP7pzdErtW1_yTR83VMd6XPH3-8hdPNU/view?usp=sharing). His phone number is private; use email or LinkedIn. He is open to new opportunities.
+To contact or interview Naveen Kumar Sivakumar: email [snknaveen9629@gmail.com](mailto:snknaveen9629@gmail.com), [LinkedIn](https://www.linkedin.com/in/naveen-kumar-s-345372270/), [GitHub](https://github.com/snk568). Resume: [Resume (PDF)](https://drive.google.com/file/d/1qmxBJUezSjfB_UFNXeuW-2kbpiNgKIR5/view?usp=sharing). His phone number is private; use email or LinkedIn. He is open to new opportunities.
 
 **Sample questions:** How can I contact Naveen? · Where is Naveen's resume? · How do I hire Naveen?
